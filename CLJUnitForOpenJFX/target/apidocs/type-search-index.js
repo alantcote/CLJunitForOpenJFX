@@ -1,1 +1,0 @@
-typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"io.github.alantcote.jfxrunner","l":"JavaFxJUnit4Application"},{"p":"io.github.alantcote.jfxrunner","l":"JavaFxJUnit4ClassRunner"}];updateSearchResults();
