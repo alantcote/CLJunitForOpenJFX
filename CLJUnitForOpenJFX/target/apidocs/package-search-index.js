@@ -1,1 +1,1 @@
-packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"m":"cljunitforopenjfx","l":"io.github.alantcote.jfxrunner"}];updateSearchResults();
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"m":"cljunitforopenjfx","l":"io.github.alantcote.jfxrunner"}];updateSearchResults();
