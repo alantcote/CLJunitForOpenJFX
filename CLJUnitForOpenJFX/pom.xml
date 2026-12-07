@@ -31,10 +31,10 @@
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<timestamp>${maven.build.timestamp}</timestamp>
 		<maven.build.timestamp.format>MM-dd-yyyy HH:mm</maven.build.timestamp.format>
-		<java.version>17</java.version>
+		<java.version>27</java.version>
 		<javafx.main.class>net.sf.cotelab.jfxrunner.JavaFXJUnit4Application</javafx.main.class>
 		<javafx.classifier>win</javafx.classifier>
-		<openjfx.version>18-ea+8</openjfx.version>
+		<openjfx.version>25</openjfx.version>
 		<!-- <main.class>${javafx.main.class}</main.class> -->
 	</properties>
 
