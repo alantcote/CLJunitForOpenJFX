@@ -34,7 +34,7 @@
 		<java.version>27</java.version>
 		<javafx.main.class>net.sf.cotelab.jfxrunner.JavaFXJUnit4Application</javafx.main.class>
 		<javafx.classifier>win</javafx.classifier>
-		<openjfx.version>25</openjfx.version>
+		<openjfx.version>27.0.1.1</openjfx.version>
 		<!-- <main.class>${javafx.main.class}</main.class> -->
 	</properties>
 
